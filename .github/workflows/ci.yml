@@ -3,7 +3,8 @@ name: Release checks
 on:
   push:
   pull_request:
-
+env:
+  DEPLOY_PASSWORD: ${{ secrets.DEPLOY_PASSWORD }}
 jobs:
   unit-tests-and-security:
     runs-on: ubuntu-latest
