@@ -1,7 +1,6 @@
 from os import getenv
 
-DEPLOY_PASSWORD = getenv("DEPLOY_PASSWORD")
-
+DEPLOY_PASSWORD = getenv("DEPLOY_PASSWORD", "")
 
 """Settings used when preparing a release for deployment."""
 
